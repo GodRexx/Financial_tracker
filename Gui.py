@@ -1,4 +1,4 @@
-import FreeSimpleGUI as sg
+import PySimpleGUI as sg
 from finance import add_transaction, get_summary, filter_by_category, TransactionTypes
 from file_handler import load_data, save_data
 
